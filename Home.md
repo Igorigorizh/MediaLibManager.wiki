@@ -1,3 +1,5 @@
 Welcome to the MediaLibManager wiki!
 ## Docker KB articles in russian:
 [Docker Compose: от разработки до продакшена](https://habr.com/ru/company/otus/blog/512404/)
+
+[Вы неправильно используете docker-compose](https://habr.com/ru/company/otus/blog/512404/)

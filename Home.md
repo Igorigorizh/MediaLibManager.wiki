@@ -10,7 +10,7 @@ Welcome to the MediaLibManager wiki!
 ### Особенности установки Pillow на Raspberry Pi
 apt install libjpeg8-dev zlib1g-dev
 
-### Enable forwarding from Docker containers to the outside world🔗
+### [Enable forwarding from Docker containers to the outside world](https://docs.docker.com/network/bridge/)🔗
 By default, traffic from containers connected to the default bridge network is not forwarded to the outside world. To enable forwarding, you need to change two settings. These are not Docker commands and they affect the Docker host’s kernel.
 
 1. Configure the Linux kernel to allow IP forwarding.

@@ -3,7 +3,7 @@ Welcome to the MediaLibManager wiki!
 ### HABR
 [Docker Compose: от разработки до продакшена](https://habr.com/ru/company/otus/blog/512404/)
 
-[Вы неправильно используете docker-compose](https://habr.com/ru/company/otus/blog/512404/)
+[Вы неправильно используете docker-compose](https://habr.com/ru/post/550634/)
 
 [Хранение данных в контейнерах](https://habr.com/ru/company/southbridge/blog/534334/)
 

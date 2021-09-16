@@ -10,7 +10,9 @@ Welcome to the MediaLibManager wiki!
 
 [Debian](https://docs.docker.com/engine/install/debian/)
 sudo apt update
+
 sudo apt-get update
+
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 
 ### Особенности установки Pillow на Raspberry Pi

@@ -33,3 +33,5 @@ $ sysctl net.ipv4.conf.all.forwarding=1
 2. Change the policy for the iptables FORWARD policy from DROP to ACCEPT.
 
 $ sudo iptables -P FORWARD ACCEPT
+
+### [Подробно о docker и iptables](https://codepoetry.ru/post/docker-iptables/)

@@ -6,7 +6,9 @@ Welcome to the MediaLibManager wiki!
 [Вы неправильно используете docker-compose](https://habr.com/ru/post/550634/)
 
 [Хранение данных в контейнерах](https://habr.com/ru/company/southbridge/blog/534334/)
-## Installation [(Debian)] (https://docs.docker.com/engine/install/debian/)
+## Installation (Debian)
+
+[Debian](https://docs.docker.com/engine/install/debian/)
 sudo apt update
 sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io

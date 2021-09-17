@@ -9,6 +9,7 @@ Welcome to the MediaLibManager wiki!
 ## Installation (Debian)
 
 [Debian](https://docs.docker.com/engine/install/debian/)
+
 sudo apt update
 
 sudo apt-get update

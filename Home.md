@@ -36,3 +36,4 @@ $ sysctl net.ipv4.conf.all.forwarding=1
 $ sudo iptables -P FORWARD ACCEPT
 
 ### [Подробно о docker и iptables](https://codepoetry.ru/post/docker-iptables/)
+### [how-to-install-phpliteadmin-database-in-a-raspberry-pi](https://randomnerdtutorials.com/how-to-install-phpliteadmin-database-in-a-raspberry-pi/)

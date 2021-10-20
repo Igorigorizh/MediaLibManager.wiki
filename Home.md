@@ -48,5 +48,6 @@ if data base file not visible check apache2 logs and when error found--> "PHP Fa
 then it is necessary install php7.3-mbstring and !restart apache2:
 
 $sudo apt install php7.3-mbstring
+
 $sudo service apache2 restart
 

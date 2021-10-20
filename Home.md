@@ -45,6 +45,7 @@ $sudo apt-get install --fix-missing php7.3 libapache2-mod-php7.3 php7.3-sqlite -
 $sudo wget https://bitbucket.org/phpliteadmin/public/downloads/phpLiteAdmin_v1-9-8-2.zip
 
 if data base file not visible check apache2 logs and when error found--> "PHP Fatal error:  Uncaught Error: Call to undefined function mb_strlen() in"
-then it is necessary install php7.3-mbstring:
+then it is necessary install php7.3-mbstring and !restart apache2:
 $sudo apt install php7.3-mbstring
+$sudo service apache2 restart
 

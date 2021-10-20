@@ -37,3 +37,5 @@ $ sudo iptables -P FORWARD ACCEPT
 
 ### [Подробно о docker и iptables](https://codepoetry.ru/post/docker-iptables/)
 ### [how-to-install-phpliteadmin-database-in-a-raspberry-pi](https://randomnerdtutorials.com/how-to-install-phpliteadmin-database-in-a-raspberry-pi/)
+### Changes to 2021 installation -> php7.3
+$sudo apt-get install --fix-missing php7.3 libapache2-mod-php7.3 php7.3-sqlite -y

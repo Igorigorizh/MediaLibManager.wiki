@@ -40,4 +40,7 @@ $ sudo iptables -P FORWARD ACCEPT
 #### Changes to 2021 installation 
 1. php7.3
 2. apache2 port 90 since 80 reserved for apache2 in docker environment
+3. phpLiteAdmin_v1-9-8-2
 $sudo apt-get install --fix-missing php7.3 libapache2-mod-php7.3 php7.3-sqlite -y
+$sudo wget https://bitbucket.org/phpliteadmin/public/downloads/phpLiteAdmin_v1-9-8-2.zip
+

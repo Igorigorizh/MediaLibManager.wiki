@@ -2,7 +2,7 @@ Welcome to the MediaLibManager wiki!
 ## Docker KB articles in russian:
 ### HABR
 [Docker Compose: от разработки до продакшена](https://habr.com/ru/company/otus/blog/512404/)
-
+[Практические рекомендации по работе с Docker для Python-разработчиков](https://habr.com/ru/company/wunderfund/blog/586778/)
 [Вы неправильно используете docker-compose](https://habr.com/ru/post/550634/)
 
 [Хранение данных в контейнерах](https://habr.com/ru/company/southbridge/blog/534334/)

@@ -18,8 +18,8 @@ ModuleNotFoundError: No module named 'myMediaLib_init'
 ---> working in bash environment but not with python since nested modules are not seen
 
 Solution: 
->>> import sys
->>> sys.path.insert(0, "./medialib")
->>> import medialib.myMediaLib_tools --> OK
+import sys
+sys.path.insert(0, "./medialib")
+import medialib.myMediaLib_tools --> OK
 
 

@@ -14,6 +14,7 @@ Traceback (most recent call last):
   File "/home/medialib/MediaLibManager/medialib/myMediaLib_tools.py", line 22, in <module>
     from myMediaLib_init import readConfigData
 ModuleNotFoundError: No module named 'myMediaLib_init'
+
 ---> working in bash environment but not with python since nested modules are not seen
 Solution: 
 >>> import sys

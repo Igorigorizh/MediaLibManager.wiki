@@ -1,4 +1,5 @@
 Welcome to the MediaLibManager wiki!
+![MediaLibManager](https://disk.yandex.ru/i/bxjuCr-qjGeLog)
 ## Docker KB articles in russian:
 ### HABR
 [Docker Compose: от разработки до продакшена](https://habr.com/ru/company/otus/blog/512404/)

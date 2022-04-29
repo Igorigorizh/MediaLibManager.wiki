@@ -1,5 +1,6 @@
 ## Application test inside the container
 1. get id of currently running container-> $ docker ps -a
+
 CONTAINER ID   IMAGE                      COMMAND                  CREATED          STATUS         
 50a862e85f1f   medialibmanager_medialib   "python ./medialib/_…"   17 minutes ago   Up 17 minutes  
 e2d16e10df93   medialibmanager_webui      "apachectl -DFOREGRO…"   17 minutes ago   Up 17 minutes  

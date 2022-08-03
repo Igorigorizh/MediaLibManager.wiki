@@ -24,5 +24,10 @@ import sys
 sys.path.insert(0, "./medialib")
 
 import medialib.myMediaLib_tools --> OK
-
+### sys.path permanent issue fix
+1. add './medialib' to the container at cotainer build phase
+2. Dockerfile
+************
+ENV PYTHONPATH="$PYTHONPATH:./medialib"
+************
 
